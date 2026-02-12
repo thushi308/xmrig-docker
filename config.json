@@ -1,0 +1,43 @@
+{
+  "autosave": true,
+  "donate-level": 1,
+
+  "cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "hw-aes": null,
+    "priority": null,
+    "memory-pool": false,
+    "yield": true,
+    "max-threads-hint": 100,
+    "asm": true
+  },
+
+  "opencl": {
+    "enabled": false
+  },
+
+  "cuda": {
+    "enabled": false
+  },
+
+  "randomx": {
+    "mode": "auto",
+    "1gb-pages": false,
+    "init": -1,
+    "numa": true
+  },
+
+  "pools": [
+    {
+      "coin": "xmr",
+      "algo": "randomx",
+      "url": "gulf.moneroocean.stream:10128.container",
+      "user": "44XU5UizPQ9a8xDdtd1qWnRCsZqJKqTefGWR4Mq7XPzA24dFwfrbPsKgwQBkDYhTs8S7quwn4HnMH7WYmLzXXPB1NuPbb64",
+      "pass": "cpu",
+      "keepalive": true,
+      "nicehash": false,
+      "tls": false
+    }
+  ]
+}
